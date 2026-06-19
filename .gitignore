@@ -1,0 +1,39 @@
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies
+vendor/
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Temporary
+temp/
+tmp/
+*.tmp
+
+# Uploads
+uploads/
+
+# Backups
+backups/
+*.backup
+*.sql
+
+# Logs
+*.log
+logs/
+
+# Cache
+cache/
+.cache
